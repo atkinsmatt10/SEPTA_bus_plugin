@@ -1,0 +1,146 @@
+- keyname: bus_route
+  field_type: select
+  name: Bus Route
+  description: Select your SEPTA bus or trolley route
+  options:
+    - 1 - Parx Casino to 54th-City: 1
+    - 2 - 20th-Johnston to Pulaski-Hunting Park: 2
+    - 3 - 33rd-Cecil B. Moore to Frankford TC: 3
+    - 4 - Fern Rock TC to Broad-Pattison: 4
+    - 5 - Front-Market to Frankford TC: 5
+    - 6 - Olney TC to Cheltenham-Ogontz: 6
+    - 7 - Pier 70 to 33rd-Dauphin: 7
+    - 8 - Olney TC to Frankford TC: 8
+    - 9 - 4th-Walnut to Andorra: 9
+    - 12 - 3rd-Pine to 50th-Woodland: 12
+    - 14 - Oxford Valley Mall to Frankford TC: 14
+    - 16 - Cheltenham-Ogontz to City Hall: 16
+    - 17 - Front-Market to Broad-Pattison: 17
+    - 18 - Fox Chase to Cedarbrook Plaza: 18
+    - 19 - Torresdale Station to Frankford TC: 19
+    - 20 - Philadelphia Mills to Frankford TC: 20
+    - 21 - Penn's Landing to 69th Street TC: 21
+    - 22 - Warminster to Olney TC: 22
+    - 23 - Broad-Oregon to Chestnut Hill: 23
+    - 24 - Southampton to Frankford TC: 24
+    - 25 - Frankford TC to Columbus Commons: 25
+    - 26 - Frankford TC to Chelten Ave Station: 26
+    - 27 - Broad-Carpenter to Plymouth Meeting Mall: 27
+    - 28 - Fern Rock TC to Torresdale-Cottman: 28
+    - 29 - Pier 70 to 33rd-Dickinson: 29
+    - 30 - Amtrak 30th Street Station to 69th Street TC: 30
+    - 31 - City Hall to 76th-City: 31
+    - 32 - Broad-Carpenter to Ridge-Lyceum: 32
+    - 33 - Penn's Landing to 23rd-Venango: 33
+    - 35 - Manayunk - Roxborough Loop: 35
+    - 37 - Chester TC to Broad-Snyder: 37
+    - 38 - 5th-Market to Wissahickon TC: 38
+    - 39 - Richmond-Cumberland to 33rd-Dauphin: 39
+    - 40 - 2nd-Lombard to Conshohocken-Monument: 40
+    - 42 - Penn's Landing to Wycombe: 42
+    - 43 - Richmond-Cumberland to 50th-Parkside: 43
+    - 44 - 5th-Market to Ardmore: 44
+    - 45 - Broad & Oregon to Noble & 12th: 45
+    - 46 - 58th-Baltimore to 63rd-Malvern: 46
+    - 47 - Whitman Plaza to 5th-Godfrey: 47
+    - 47m - Spring Garden via 9th Street: 47m
+    - 48 - Front-Market to 27th-Allegheny: 48
+    - 50 - Parx Casino to Frankford TC: 50
+    - 52 - 49th-Woodland to 54th-City: 52
+    - 53 - Wayne-Carpenter to Broad-Hunting Park: 53
+    - 54 - Richmond-Cambria to 33rd-Dauphin: 54
+    - 55 - Doylestown to Olney TC: 55
+    - 56 - 23rd-Venango to Torresdale-Cottman: 56
+    - 57 - Whitman Plaza to Fern Rock TC: 57
+    - 58 - Neshaminy Mall to Frankford TC: 58
+    - 59 - Castor-Bustleton to Arrott TC: 59
+    - 60 - 35th-Allegheny to Richmond-Westmoreland: 60
+    - 61 - 9th-Market to Manayunk: 61
+    - 62 - 9th-Market to Andorra: 62
+    - 64 - 50th-Parkside to Pier 70: 64
+    - 65 - Germantown-Chelten to 69th Street TC: 65
+    - 66 - Frankford TC to Frankford-Knights: 66
+    - 67 - Philadelphia Mills to Frankford TC: 67
+    - 68 - Broad-Oregon to 69th Street TC: 68
+    - 70 - Frankford-Gregg to Fern Rock TC: 70
+    - 73 - Frankford TC to Richmond-Westmoreland: 73
+    - 75 - Wayne Junction to Arrott TC: 75
+    - 77 - Roosevelt-St. Vincent to Chestnut Hill: 77
+    - 78 - Express Cornwells Heights to Center City: 78
+    - 79 - Columbus Commons to 29th-Snyder: 79
+    - 80 - Express Horsham to Olney TC: 80
+    - 84 - Bustleton to Frankford TC: 84
+    - 88 - Bethayres to Frankford TC: 88
+    - 89 - Front-Dauphin to Arrott TC: 89
+    - 90 - Plymouth Meeting Mall to Norristown TC: 90
+    - "91"
+    - "92"
+    - "93"
+    - "94"
+    - "95"
+    - "96"
+    - "97"
+    - "98"
+    - "99"
+    - "103"
+    - "104"
+    - "105"
+    - "106"
+    - "107"
+    - "108"
+    - "109"
+    - "110"
+    - "111"
+    - "112"
+    - "113"
+    - "114"
+    - "115"
+    - "117"
+    - "118"
+    - "119"
+    - "120"
+    - "123"
+    - "124"
+    - "125"
+    - "126"
+    - "127"
+    - "128"
+    - "129"
+    - "130"
+    - "131"
+    - "132"
+    - "133"
+    - "139"
+    - "150"
+    - "201"
+    - "204"
+    - "205"
+    - "206"
+    - "310"
+    - BSO - NiteOwl Fern Rock TC to South Philly: BSO
+    - MFO - NiteOwl Frankford TC to 69th Street TC: MFO
+    - G - Overbrook to Columbus Commons: G
+    - H - Broad-Erie to Cheltenham-Ogontz: H
+    - XH - Broad-Erie to Cheltenham-Ogontz (Express): XH
+    - J - Chelten-Wissahickon to Richmond-Orthodox: J
+    - K - Ridge-Midvale to Arrott TC: K
+    - L - Plymouth Meeting Mall to Olney TC: L
+    - R - Wissahickon TC to Frankford TC: R
+    - LUCY - University City Loop: LUCY
+    - 10 (Trolley) - 13th-Market to 63rd-Malvern: 10
+    - 11 (Trolley) - 13th-Market to Darby TC: 11
+    - 15 (Trolley) - 63rd-Girard to Richmond-Westmoreland: 15
+    - 34 (Trolley) - 13th-Market to 61st-Baltimore: 34
+    - 36 (Trolley) - 13th-Market to 80th-Eastwick: 36
+    - 101 (Trolley) - Media to 69th Street TC: 101
+    - 102 (Trolley) - Sharon Hill to 69th Street TC: 102
+  default: "7"
+  help_text: Find route names and numbers at <a href="https://www3.septa.org/VIBusAndTrolley.html" target="_blank" class="underline">SEPTA Bus Routes</a>
+
+- keyname: stop_id
+  field_type: string
+  name: Stop ID
+  description: Enter your SEPTA bus stop ID
+  placeholder: "12345"
+  help_text: Find your Stop ID at bus stops on the route schedule, or use <a href="https://www3.septa.org/transitview" target="_blank" class="underline">SEPTA TransitView</a>
+
