@@ -2,9 +2,9 @@
 # Copy this into the main plugin settings
 
 strategy: polling
-polling_url: https://www3.septa.org/api/BusSchedules/index.php?stop_id={{ stop_id }}&route={{ bus_route }}
-https://www3.septa.org/api/Alerts/get_alert_data.php?req1=bus_route_{{ bus_route }}
-https://www3.septa.org/api/TransitView/index.php?route={{ bus_route }}
+polling_url: https://external.transitapp.com/v3/public/stop_departures?global_stop_id={{ stop_id }}&max_num_departures=10&should_update_realtime=true&locale=en
+
+polling_headers: apiKey=a416f99f02124848101e8a3428710c374af5027cd90df5fa486ba728319ed085
 
 # Note: Custom fields are configured separately in the "Custom Fields" section
 # See custom_fields.yaml for the field definitions
