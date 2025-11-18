@@ -29,7 +29,7 @@ A TRMNL plugin that displays real-time transit arrival information using the Tra
 
 ### 2. Find Your Stop Information
 
-You need three pieces of information:
+You need two pieces of information:
 
 #### A. Global Stop ID
 Format: `SEPTAB:92652` (feed_id:stop_id)
@@ -49,9 +49,7 @@ Example: `22nd & Fitzwater`
 This is what displays on your screen. You can name it whatever you want.
 
 #### C. Network ID
-Format: `SEPTA|Philadelphia`
-
-This is returned in the `route_network_name` or `route_network_id` from the API response.
+Removed. The plugin no longer requires a network ID field; it uses only the Global Stop ID for polling.
 
 ### 3. Create the Plugin in TRMNL
 
@@ -79,10 +77,10 @@ polling_headers: apiKey=YOUR_API_KEY_HERE
 #### B. Custom Fields Configuration
 Copy the contents of `custom_fields.yaml` into the **Custom Fields** section:
 
-This defines three user-facing fields:
+This defines user-facing fields:
 - **Global Stop ID**: The Transit App stop identifier
 - **Stop Name**: Friendly name for display
-- **Network ID**: The transit network identifier
+- **About This Plugin**: Author / plugin info for end‑user support
 
 **Important**: The custom fields YAML goes in the "Custom Fields" section of TRMNL, NOT in the main configuration!
 
@@ -197,8 +195,7 @@ The stop name is set in your custom fields. Update it anytime in the plugin inst
 
 1. **Verify API Key**: Make sure your Transit App API key is valid
 2. **Check Stop ID**: Ensure your `global_stop_id` is correct (format: `FEED:STOPID`)
-3. **Network ID**: Verify the network ID matches the format from the API
-4. **Force Refresh**: Click "Force Refresh" in TRMNL to fetch new data
+3. **Force Refresh**: Click "Force Refresh" in TRMNL to fetch new data
 
 ### Incorrect Times
 
@@ -221,7 +218,6 @@ The stop name is set in your custom fields. Update it anytime in the plugin inst
 
 **"Invalid request"**:
 - Check your API key is correct
-- Verify the `network_id` format (should include pipe: `|`)
 
 ## Finding Your Information
 

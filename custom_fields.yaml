@@ -12,10 +12,10 @@
   placeholder: "22nd & Fitzwater"
   help_text: This will be displayed on your screen (e.g., "22nd & Fitzwater")
 
-- keyname: network_id
-  field_type: string
-  name: Network ID
-  description: Enter the transit network ID
-  placeholder: "SEPTA|Philadelphia"
-  help_text: Network ID from Transit App (e.g., "SEPTA|Philadelphia", "MTA New York City Transit")
+- keyname: about_plugin
+  field_type: author_bio
+  name: About This Plugin
+  description: Real-time transit departures for your TRMNL, powered by the Transit App API.
+  help_text: Learn more about TRMNL plugins and the Transit App API using the links below.
+  learn_more_url: https://github.com/atkinsmatt10/SEPTA_bus_plugin
 
